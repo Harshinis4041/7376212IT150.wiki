@@ -1,0 +1,163 @@
+Steps for initial installation
+------------------------------
+--> Open GitHub and create a new repository and complete documentation work in the wiki of the repository
+**Reference:
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/d3b92899-c5c2-4151-b38e-5015a02426a2)
+--> Install VS Code (IDE)
+   -- Install an extension named Go 
+      **Reference:
+      ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6bfb74ac-247e-481c-ae3a-
+      87b44e069d49) 
+--> Install GoLang (Runtime extension) from the url:https://go.dev/dl/
+--> Install Postman application (to test the rest API) from the url:https://www.postman.com/downloads/
+   -- Sign in with the personal account 
+      **Reference:
+      ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/2daa2920-865d-4d52-9164-
+      6c786e956098)
+--> Install Docker for desktop from the url:https://www.docker.com/products/docker-desktop/
+   -- Sign in with Docker using the personal account (in docker hub)
+
+
+Hello world program in Go
+-------------------------
+--> Refer https://go.dev/doc/tutorial/ & https://gobyexample.com/ for new learnings
+--> In VS code create a new folder and a file name with an extension .go (here hello.go)
+--> **Program:
+    package main
+    import "fmt"
+    func main() {
+    fmt.Println("Hello, World!")
+    }
+--> Run the above program using the following command
+   -- go run hello.go (file name)
+   **Reference:
+   ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/27347f8e-bb14-4752-9f00- 
+   be0efe21fed1)
+--> Build the code using the following command  //where a file is created with .exe extension
+   -- go build hello.go 
+   -- .\hello.exe    // if there is a change in the program we have to rebuild the code again
+   **Reference:
+   ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/e4b85ea3-ca34-44a4-a29a- 
+   2b325d315966)
+--> hello.go can be pushed into github instead of .exe because if we need to do some changes then it can be 
+    done 
+   -- .gitignore can be used to stop .exe (or any not required) files to get pushed into the GitHub
+--> External package import commands 
+    **Program:
+    package main
+    import "fmt"
+    import "rsc.io/quote"
+    func main() {
+    fmt.Println(quote.Go())
+    }
+   -- Error in the terminal 
+      -- "could not import rsc.io/quote (cannot find package)"
+         -- Commands to rectify the error
+             go mod init hello
+             go mod tidy
+             go run hello.go
+      **Reference:
+      ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6d2c9e3d-4814-48af-9f50- 
+      78f142df5248)
+      ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/0a43f230-5cea-4378-b07a- 
+      f75120e2e196)
+      ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/2a8e8855-9d53-432f-96fd- 
+      5056f9e57761)
+
+
+Creating a New module in Go
+---------------------------
+--> Create a new package or new module using mkdir command (here greetings) and redirect the directory using cd 
+    command
+--> Create a new file named as greetings.go
+    **Program:
+      package greetings
+      import "fmt"
+      // Hello returns a greeting for the named person.
+      func Hello(name string) string {                 //return type is string
+      // Return a greeting that embeds the name in a message.
+      message := fmt.Sprintf("Hi, %v. Welcome!", name) // := is used to assign values of any data type
+      return message //message is variable name and is in local scope 
+      }
+     ** Commands
+       go mod init example.com/greetings
+     ** Reference:
+       ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/749c5980-abaa-4a6a-80f9- 
+       6936f049dfd2)
+     -- func main is not there so this code wouldn't run // in go lang it is needed
+     -- To resolve this we have to call the code from another module
+                                   ----------------------------------
+         -- Go lang has Slices data structures // in python like list
+        
+           -- Create a new folder (here hello) -- a new directory
+           -- **Program: 
+              *** In hello.go
+              package main
+              import (
+	      "fmt"
+              "example.com/greetings"
+               )
+               func main() {
+	       // Get a greeting message and print it.
+	       message := greetings.Hello("Gladys")
+	       fmt.Println(message)
+               }
+            ***Reflection of code in go.mod inside hello folder
+               module example.com/hello
+               go 1.22.1
+               replace example.com/greetings => ../greetings
+               require example.com/greetings v0.0.0-00010101000000-000000000000
+          *** Commands used:
+              cd hello
+              go mod init example.com/
+              go mod edit -replace example.com/greetings=../greetings
+              go mod tidy
+              go run hello.go
+         **Reference:
+           ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/765c860b-de68-4390-a822- 
+           a4945f4f8779)
+          ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/d3f59f73-7943-4bb1-9a4f- 
+          967f4248af63)
+
+
+API end points and HTTP server
+-----------------------------------
+--> Create a folder (here http-server)
+    ** Commands:
+       cd http-server
+       go mod init hellogohttp/m/v2
+    ** Program: (inside the file main.go which is under http-server folder)
+       package main
+       import (
+	"fmt"
+	"log"
+	"net/http")
+        func main() {
+	http.HandleFunc("/hello", func(w http.ResponseWriter, r *http.Request) { // w - response writer 
+                                                                                // r - response request
+		fmt.Fprintf(w, "Hello, World!") // w -- write as helloworld (hello is written as helloworld)
+	})
+
+	fmt.Printf("Server running (port=8080), route: http://localhost:8080/helloworld\n")
+	if err := http.ListenAndServe(":8080", nil); err != nil { //listenandserve is to tell to start with 
+                                                                  //  this port number
+		log.Fatal(err)  // fatal is a kind of error
+	}
+        }
+       **Reference:
+        ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6b6d0e08-69c3-4c5f-ae89- 
+        ed39478fd08b)
+--> **command
+    go run .\main.go
+    Server running (port=8080), route: http://localhost:8080/helloworld
+    ** Reference 
+       -- When we use http://localhost:8080/helloworld the o/p is 404 page not found error       
+       ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/bfcb996a-bb58-4345-81f8-7ffa42acb7eb)
+       -- When we use http://localhost:8080/hello the o/p is displayed
+       ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/d4e2b2bb-1720-4515-90b3-366c639ce4cd)
+
+
+
+
+
+
