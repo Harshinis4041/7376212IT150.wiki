@@ -190,6 +190,10 @@ API end points and HTTP server
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/838ae201-6812-44fa-98cc-e3a4baae4481)
 
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/388984cf-0e16-4b2f-98b0-99e0c6fc9757)
+
+
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6a1ac9c7-7250-4b07-b7df-aea25ecf9b82)
 
 
 
