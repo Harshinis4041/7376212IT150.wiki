@@ -35,11 +35,10 @@ func main() {
     fmt.Println("Hello, World!")
 }
 
---> Run the above program using the following command
-   -- go run hello.go (file name)
-   **Reference:
-   ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/27347f8e-bb14-4752-9f00- 
-   be0efe21fed1)
+--> Run the above program using the following command -- go run hello.go (file name)
+  
+   ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/27347f8e-bb14-4752-9f00be0efe21fed1)
+
 --> Build the code using the following command  //where a file is created with .exe extension
    -- go build hello.go 
    -- .\hello.exe    // if there is a change in the program we have to rebuild the code again
