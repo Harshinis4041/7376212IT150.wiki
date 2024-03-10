@@ -1,7 +1,7 @@
 Steps for initial installation
 ------------------------------
 --> Open GitHub and create a new repository and complete documentation work in the wiki of the repository
-**Reference:
+
   ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/d3b92899-c5c2-4151-b38e-5015a02426a2)
 --> Install VS Code (IDE)
    -- Install an extension named Go 
