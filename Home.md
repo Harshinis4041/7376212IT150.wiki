@@ -6,8 +6,8 @@ Steps for initial installation
 
 --> Install VS Code (IDE)
    -- Install an extension named Go 
-      **Reference:
-      ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6bfb74ac-247e-481c-ae3a-
+
+  ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6bfb74ac-247e-481c-ae3a-
       87b44e069d49) 
 --> Install GoLang (Runtime extension) from the url:https://go.dev/dl/
 --> Install Postman application (to test the rest API) from the url:https://www.postman.com/downloads/
