@@ -8,12 +8,14 @@ Steps for initial installation
    -- Install an extension named Go 
 
   ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6bfb74ac-247e-481c-ae3a-87b44e069d49) 
+
 --> Install GoLang (Runtime extension) from the url:https://go.dev/dl/
+
 --> Install Postman application (to test the rest API) from the url:https://www.postman.com/downloads/
-   -- Sign in with the personal account 
-      **Reference:
-      ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/2daa2920-865d-4d52-9164-
-      6c786e956098)
+-- Sign in with the personal account 
+ 
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/2daa2920-865d-4d52-9164-6c786e956098)
+
 --> Install Docker for desktop from the url:https://www.docker.com/products/docker-desktop/
    -- Sign in with Docker using the personal account (in docker hub)
 
