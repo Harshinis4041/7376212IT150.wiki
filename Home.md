@@ -42,9 +42,9 @@ func main() {
 --> Build the code using the following command  //where a file is created with .exe extension
    -- go build hello.go 
    -- .\hello.exe    // if there is a change in the program we have to rebuild the code again
-   **Reference:
-   ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/e4b85ea3-ca34-44a4-a29a- 
-   2b325d315966)
+
+   ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/e4b85ea3-ca34-44a4-a29a2b325d315966)
+
 --> hello.go can be pushed into github instead of .exe because if we need to do some changes then it can be 
     done 
    -- .gitignore can be used to stop .exe (or any not required) files to get pushed into the GitHub
