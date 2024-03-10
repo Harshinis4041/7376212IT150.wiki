@@ -153,17 +153,22 @@ API end points and HTTP server
        **Reference:
         ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6b6d0e08-69c3-4c5f-ae89- 
         ed39478fd08b)
---> 
-    ``go run .\main.go
-    Server running (port=8080), route: http://localhost:8080/helloworld``
+
+-->  ``>>go run .\main.go
+         Server running (port=8080), route: http://localhost:8080/helloworld``
   
-  -- When we use http://localhost:8080/helloworld the o/p is 404 page not found error       
- ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/bfcb996a-bb58-4345-81f8-7ffa42acb7eb)
-       -- When we use http://localhost:8080/hello the o/p is displayed
+  -- When we use http://localhost:8080/helloworld the o/p is 404 page not found error  
+     
+  ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/bfcb996a-bb58-4345-81f8-7ffa42acb7eb)
+ 
+  -- When we use http://localhost:8080/hello the o/p is displayed
+
   ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/d4e2b2bb-1720-4515-90b3-366c639ce4cd)
+
 --> Launching the localhost port in the postman in get method
  
   ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/11688147-1ea7-4e57-8a20-0c0f6ac80565)
+
   ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/e766fadb-2735-47ee-b975-dbd161aa5a49)
 
 
