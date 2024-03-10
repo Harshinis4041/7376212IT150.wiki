@@ -28,10 +28,13 @@ Hello world program in Go
 --> In VS code create a new folder and a file name with an extension .go (here hello.go)
 
 --> package main
-    import "fmt"
-    func main() {
+
+import "fmt"
+
+func main() {
     fmt.Println("Hello, World!")
-    }
+}
+
 --> Run the above program using the following command
    -- go run hello.go (file name)
    **Reference:
