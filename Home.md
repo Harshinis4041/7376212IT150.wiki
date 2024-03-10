@@ -173,6 +173,22 @@ API end points and HTTP server
 
   ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/e766fadb-2735-47ee-b975-dbd161aa5a49)
 
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/873650f7-9c6c-4c92-abc0-a2457bd5d28d)
+
+
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/27763b23-5765-4f64-81ef-e92782f22b74)
+
+
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/424149ef-1e90-4584-b342-dfd71997ba1c)
+
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/ab05cac0-75e2-46e4-b58c-5bd43bf0a252)
+
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/181ea9b3-891d-4206-8318-eb28b45298d0)
+
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/c24d7955-63ec-422d-881e-d3b8ab28cf52)
+
+
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/838ae201-6812-44fa-98cc-e3a4baae4481)
 
 
 
