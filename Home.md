@@ -13,6 +13,7 @@ Steps for initial installation
 
 --> Install Postman application (to test the rest API) from the url:https://www.postman.com/downloads/
 -- Sign in with the personal account 
+
  
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/2daa2920-865d-4d52-9164-6c786e956098)
 
@@ -23,9 +24,10 @@ Steps for initial installation
 Hello world program in Go
 -------------------------
 --> Refer https://go.dev/doc/tutorial/ & https://gobyexample.com/ for new learnings
+
 --> In VS code create a new folder and a file name with an extension .go (here hello.go)
---> **Program:
-    package main
+
+--> package main
     import "fmt"
     func main() {
     fmt.Println("Hello, World!")
