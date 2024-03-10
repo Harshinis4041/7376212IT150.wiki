@@ -164,9 +164,7 @@ API end points and HTTP server
 --> Launching the localhost port in the postman in get method
  
   ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/11688147-1ea7-4e57-8a20-0c0f6ac80565)
- ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/fe70cc7f-89eb-4b14-bab58b2cefe274f2)
-
-
+  ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/e766fadb-2735-47ee-b975-dbd161aa5a49)
 
 
 
