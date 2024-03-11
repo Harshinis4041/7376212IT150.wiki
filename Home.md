@@ -89,26 +89,30 @@ Creating a New module in Go
 
       // Return a greeting that embeds the name in a message.
 
-      message := fmt.Sprintf("Hi, %v. Welcome!", name) // := is used to assign values 
+      message := fmt.Sprintf("Hi, %v. Welcome!", name)  
    
-      of any data type
+      // := is used to assign values of any data type
 
       return message //message is variable name and is in local scope 
 
       }
    `
 
+**Commands:**
 
-     Commands:
       `go mod init example.com/greetings`
-     ** Reference:
-       ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/749c5980-abaa-4a6a-80f9-6936f049dfd2)
-     -- func main is not there so this code wouldn't run // in go lang it is needed
+
+    
+       ![image(https://github.com/Harshinis4041/7376212IT150/assets/158650670/749c5980abaa-4a6a-80f9-6936f049dfd2)
+
+     -- func main is not there so this code wouldn't run // in go Lang it is needed
+
      -- To resolve this we have to call the code from another module
-                                   ----------------------------------
+                                  
          -- Go lang has Slices data structures // in python like list
         
            -- Create a new folder (here hello) -- a new directory
+
            -- **Program: 
               *** In hello.go
               package main
