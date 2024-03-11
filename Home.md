@@ -108,7 +108,9 @@ Creating a New module in Go
      -- func main is not there so this code wouldn't run // in go Lang it is needed
 
      -- To resolve this we have to call the code from another module
-                                  
+   
+**To call code from another module**    
+                           
      -- Go lang has Slices data structures // in python like list
         
      -- Create a new folder (here hello) -- a new directory
@@ -140,6 +142,9 @@ Creating a New module in Go
               go mod edit -replace example.com/greetings=../greetings
               go mod tidy
               go run hello.go 
+
+
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/9d2f8502-17b9-4104-88a0-7d947e7da15f)
 
 
 !image(https://github.com/Harshinis4041/7376212IT150/assets/158650670/749c5980abaa-4a6a-80f9-6936f049dfd2)
