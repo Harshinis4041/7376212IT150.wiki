@@ -75,17 +75,30 @@ func main() {
 
 Creating a New module in Go
 ---------------------------
+
 --> Create a new package or new module using mkdir command (here greetings) and redirect the directory using cd command
+
 --> Create a new file named as greetings.go
    `  package greetings
+
       import "fmt"
+
       // Hello returns a greeting for the named person.
-      func Hello(name string) string {                 //return type is string
+
+      func Hello(name string) string { //return type is string
+
       // Return a greeting that embeds the name in a message.
-      message := fmt.Sprintf("Hi, %v. Welcome!", name) // := is used to assign values of any data type
+
+      message := fmt.Sprintf("Hi, %v. Welcome!", name) // := is used to assign values 
+   
+      of any data type
+
       return message //message is variable name and is in local scope 
+
       }
    `
+
+
      Commands:
       `go mod init example.com/greetings`
      ** Reference:
