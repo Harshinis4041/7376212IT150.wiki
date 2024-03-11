@@ -144,6 +144,10 @@ Creating a New module in Go
               go run hello.go 
 
 
+
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/8297042d-49f7-4bf6-909d-41ae7f5e3a1e)
+
+
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/9d2f8502-17b9-4104-88a0-7d947e7da15f)
 
 
