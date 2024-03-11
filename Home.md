@@ -89,8 +89,7 @@ Creating a New module in Go
      Commands:
       `go mod init example.com/greetings`
      ** Reference:
-       ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/749c5980-abaa-4a6a-80f9- 
-       6936f049dfd2)
+       ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/749c5980-abaa-4a6a-80f9-6936f049dfd2)
      -- func main is not there so this code wouldn't run // in go lang it is needed
      -- To resolve this we have to call the code from another module
                                    ----------------------------------
@@ -121,10 +120,8 @@ Creating a New module in Go
               go mod tidy
               go run hello.go
          **Reference:
-           ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/765c860b-de68-4390-a822- 
-           a4945f4f8779)
-          ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/d3f59f73-7943-4bb1-9a4f- 
-          967f4248af63)
+           ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/765c860b-de68-4390-a822-a4945f4f8779)
+          ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/d3f59f73-7943-4bb1-9a4f-967f4248af63)
 
 
 API end points and HTTP server
@@ -152,8 +149,7 @@ API end points and HTTP server
 	}
         }
        **Reference:
-        ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6b6d0e08-69c3-4c5f-ae89- 
-        ed39478fd08b)
+        ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6b6d0e08-69c3-4c5f-ae89-ed39478fd08b)
 
 -->  ``>>go run .\main.go
          Server running (port=8080), route: http://localhost:8080/helloworld``
