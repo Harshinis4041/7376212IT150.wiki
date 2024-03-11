@@ -96,14 +96,14 @@ Creating a New module in Go
       return message //message is variable name and is in local scope 
 
       }
-   `
+   
 
 **Commands:**
 
       `go mod init example.com/greetings`
 
     
-       ![image(https://github.com/Harshinis4041/7376212IT150/assets/158650670/749c5980abaa-4a6a-80f9-6936f049dfd2)
+       !image(https://github.com/Harshinis4041/7376212IT150/assets/158650670/749c5980abaa-4a6a-80f9-6936f049dfd2)
 
      -- func main is not there so this code wouldn't run // in go Lang it is needed
 
