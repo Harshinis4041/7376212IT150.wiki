@@ -188,29 +188,56 @@ Creating a New module in Go
 API end points and HTTP server
 -----------------------------------
 --> Create a folder (here http-server)
-    ** Commands:
-       cd http-server
-       go mod init hellogohttp/m/v2
-    ** Program: (inside the file main.go which is under http-server folder)
+
+**Commands:**
+
+       ``cd http-server
+       go mod init hellogohttp/m/v2``
+
+**main.go -- > under http-server folder)**
+
        package main
+
        import (
-	"fmt"
+
+       "fmt"
+
 	"log"
+
 	"net/http")
+
         func main() {
-	http.HandleFunc("/hello", func(w http.ResponseWriter, r *http.Request) { // w - response writer 
-                                                                                // r - response request
-		fmt.Fprintf(w, "Hello, World!") // w -- write as helloworld (hello is written as helloworld)
+
+	http.HandleFunc("/hello", func(w http.ResponseWriter, r *http.Request) { 
+        
+        // w - response writer 
+        
+       // r - response request
+       
+       fmt.Fprintf(w, "Hello, World!") 
+       
+        // w -- write as helloworld (hello is written as helloworld)
+
 	})
 
-	fmt.Printf("Server running (port=8080), route: http://localhost:8080/helloworld\n")
-	if err := http.ListenAndServe(":8080", nil); err != nil { //listenandserve is to tell to start with 
-                                                                  //  this port number
-		log.Fatal(err)  // fatal is a kind of error
-	}
-        }
+	fmt.Printf("Server running (port=8080), 
 
-        ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6b6d0e08-69c3-4c5f-ae89-ed39478fd08b)
+         route:http://localhost:8080/helloworld\n")
+  
+	if err := http.ListenAndServe(":8080", nil); err != nil { 
+ 
+        //listenandserve is to tell to start with 
+        
+        //  this port number
+		
+        log.Fatal(err)  // fatal is a kind of error
+
+	}
+
+        }``
+   
+
+       ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6b6d0e08-69c3-4c5f-ae89-ed39478fd08b)
 
 -->  go run .\main.go
      Server running (port=8080), route: http://localhost:8080/helloworld
