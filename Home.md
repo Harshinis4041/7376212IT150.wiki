@@ -48,21 +48,23 @@ func main() {
 --> hello.go can be pushed into github instead of .exe because if we need to do some changes then it can be 
     done 
    -- .gitignore can be used to stop .exe (or any not required) files to get pushed into the GitHub
---> External package import commands 
-    **Program:
-    package main
+
+--> External package import commands
+ 
+    ` package main
     import "fmt"
     import "rsc.io/quote"
     func main() {
     fmt.Println(quote.Go())
-    }
-   -- Error in the terminal 
-      -- "could not import rsc.io/quote (cannot find package)"
-         -- Commands to rectify the error
-             go mod init hello
+    }`
+   
+
+   -- Error in the terminal : **"could not import rsc.io/quote (cannot find package)"**_
+       Commands to rectify the error
+            `go mod init hello
              go mod tidy
              go run hello.go
-    
+            ` 
 
  ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6d2c9e3d-4814-48af-9f50-78f142df5248)
 
@@ -73,11 +75,9 @@ func main() {
 
 Creating a New module in Go
 ---------------------------
---> Create a new package or new module using mkdir command (here greetings) and redirect the directory using cd 
-    command
+--> Create a new package or new module using mkdir command (here greetings) and redirect the directory using cd command
 --> Create a new file named as greetings.go
-    **Program:
-      package greetings
+   `  package greetings
       import "fmt"
       // Hello returns a greeting for the named person.
       func Hello(name string) string {                 //return type is string
@@ -85,8 +85,9 @@ Creating a New module in Go
       message := fmt.Sprintf("Hi, %v. Welcome!", name) // := is used to assign values of any data type
       return message //message is variable name and is in local scope 
       }
-     ** Commands
-       go mod init example.com/greetings
+   `
+     Commands:
+      `go mod init example.com/greetings`
      ** Reference:
        ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/749c5980-abaa-4a6a-80f9- 
        6936f049dfd2)
