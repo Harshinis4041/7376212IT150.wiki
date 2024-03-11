@@ -137,8 +137,8 @@ Creating a New module in Go
                require example.com/greetings v0.0.0-00010101000000-000000000000
 
 **Commands used:**
-``
-              cd hello
+
+              ``cd hello
 
               go mod init example.com/
 
