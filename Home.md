@@ -177,12 +177,16 @@ Creating a New module in Go
               go mod init example.com/
               go mod edit -replace example.com/greetings=../greetings
               go mod tidy
-              go run hello.go `
+              go run hello.go 
 
-       !image(https://github.com/Harshinis4041/7376212IT150/assets/158650670/749c5980abaa-4a6a-80f9-6936f049dfd2)
 
-      ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/765c860b-de68-4390-a822-a4945f4f8779)
-     ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/d3f59f73-7943-4bb1-9a4f-967f4248af63)
+!image(https://github.com/Harshinis4041/7376212IT150/assets/158650670/749c5980abaa-4a6a-80f9-6936f049dfd2)
+
+
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/765c860b-de68-4390-a822-a4945f4f8779)
+
+
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/d3f59f73-7943-4bb1-9a4f-967f4248af63)
 
 
 API end points and HTTP server
@@ -193,6 +197,7 @@ API end points and HTTP server
 
        ``cd http-server
        go mod init hellogohttp/m/v2``
+
 
 **main.go -- > under http-server folder)**
 
@@ -232,7 +237,7 @@ API end points and HTTP server
 		
        log.Fatal(err)  // fatal is a kind of error
 
-	}
+	 }
 
         }
    
@@ -240,8 +245,8 @@ API end points and HTTP server
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6b6d0e08-69c3-4c5f-ae89-ed39478fd08b)      
 
--->  go run .\main.go
-     Server running (port=8080), route: http://localhost:8080/helloworld
+-->  ``go run .\main.go
+     Server running (port=8080), route: http://localhost:8080/helloworld``
   
   -- When we use http://localhost:8080/helloworld the o/p is 404 page not found error  
      
@@ -253,24 +258,33 @@ API end points and HTTP server
 
 --> Launching the localhost port in the postman in get method
  
-  ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/11688147-1ea7-4e57-8a20-0c0f6ac80565)
+  
+
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/11688147-1ea7-4e57-8a20-0c0f6ac80565)
 
 
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/e766fadb-2735-47ee-b975-dbd161aa5a49)
 
-  ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/e766fadb-2735-47ee-b975-dbd161aa5a49)
+
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/873650f7-9c6c-4c92-abc0-a2457bd5d28d)
 
+
+
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/27763b23-5765-4f64-81ef-e92782f22b74)
+
 
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/424149ef-1e90-4584-b342-dfd71997ba1c)
 
 
+
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/ab05cac0-75e2-46e4-b58c-5bd43bf0a252)
 
 
+
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/181ea9b3-891d-4206-8318-eb28b45298d0)
+
 
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/c24d7955-63ec-422d-881e-d3b8ab28cf52)
@@ -294,8 +308,13 @@ API end points and HTTP server
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/a9b5ea76-0971-40d1-9c81-1faf9aee9abd)
 
+
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/ca294a58-5096-4aa9-9100-e7ec1ad77b4d)
 
 
+
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/ed47b851-1a64-4ac0-9a72-bd82db6d3a00)
+
+
+
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/54da1810-53ab-44eb-a707-36341378d50a)
