@@ -102,19 +102,16 @@ Creating a New module in Go
 
       `go mod init example.com/greetings`
 
-    
-       !image(https://github.com/Harshinis4041/7376212IT150/assets/158650670/749c5980abaa-4a6a-80f9-6936f049dfd2)
-
      -- func main is not there so this code wouldn't run // in go Lang it is needed
 
      -- To resolve this we have to call the code from another module
                                   
-         -- Go lang has Slices data structures // in python like list
+     -- Go lang has Slices data structures // in python like list
         
-           -- Create a new folder (here hello) -- a new directory
+     -- Create a new folder (here hello) -- a new directory
 
-           -- **Program: 
-              *** In hello.go
+     -- **In hello.go**
+`
               package main
               import (
 	      "fmt"
@@ -125,20 +122,26 @@ Creating a New module in Go
 	       message := greetings.Hello("Gladys")
 	       fmt.Println(message)
                }
-            ***Reflection of code in go.mod inside hello folder
+`
+
+     ** Reflection of code in go.mod inside hello folder**
+
                module example.com/hello
                go 1.22.1
                replace example.com/greetings => ../greetings
                require example.com/greetings v0.0.0-00010101000000-000000000000
-          *** Commands used:
+
+**      Commands used:**
               cd hello
               go mod init example.com/
               go mod edit -replace example.com/greetings=../greetings
               go mod tidy
-              go run hello.go
-         **Reference:
-           ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/765c860b-de68-4390-a822-a4945f4f8779)
-          ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/d3f59f73-7943-4bb1-9a4f-967f4248af63)
+              go run hello.go `
+
+       !image(https://github.com/Harshinis4041/7376212IT150/assets/158650670/749c5980abaa-4a6a-80f9-6936f049dfd2)
+
+      ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/765c860b-de68-4390-a822-a4945f4f8779)
+     ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/d3f59f73-7943-4bb1-9a4f-967f4248af63)
 
 
 API end points and HTTP server
@@ -165,11 +168,11 @@ API end points and HTTP server
 		log.Fatal(err)  // fatal is a kind of error
 	}
         }
-       **Reference:
+
         ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6b6d0e08-69c3-4c5f-ae89-ed39478fd08b)
 
--->  ``>>go run .\main.go
-         Server running (port=8080), route: http://localhost:8080/helloworld``
+-->  go run .\main.go
+     Server running (port=8080), route: http://localhost:8080/helloworld
   
   -- When we use http://localhost:8080/helloworld the o/p is 404 page not found error  
      
