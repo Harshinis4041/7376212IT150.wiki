@@ -76,6 +76,10 @@ func main() {
      ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/2a8e8855-9d53-432f-96fd-5056f9e57761)
 
 
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/342acdba-f112-4bb5-905f-4ed9d01af8e4)
+
+
+
 Creating a New module in Go
 ---------------------------
 
