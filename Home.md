@@ -28,8 +28,9 @@ Hello world program in Go
 
 --> In VS code create a new folder and a file name with an extension .go (here hello.go)
 
--->
-   `` package main
+
+
+     ``package main
 
       import "fmt"
 
@@ -44,13 +45,15 @@ Hello world program in Go
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/bd6794d9-5bba-4e2c-b91f-1e8fde21d18e)
 
 --> Build the code using the following command  //where a file is created with .exe extension
+
    -- go build hello.go 
+
    -- .\hello.exe    // if there is a change in the program we have to rebuild the code again
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6b64256f-b312-4bd3-ab7a-6aabc8761d75)
 
 
-   ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/e4b85ea3-ca34-44a4-a29a2b325d315966)
+ 
 
 --> hello.go can be pushed into github instead of .exe because if we need to do some changes then it can be 
     done 
