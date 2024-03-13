@@ -89,18 +89,20 @@ Hello world program in Go
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6d2c9e3d-4814-48af-9f50-78f142df5248)
 
-   
-     ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/0a43f230-5cea-4378-b07a-f75120e2e196)
+-->
+
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/0a43f230-5cea-4378-b07a-f75120e2e196)
  
+-->
 
-     ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/2a8e8855-9d53-432f-96fd-5056f9e57761)
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/2a8e8855-9d53-432f-96fd-5056f9e57761)
 
+-->
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/342acdba-f112-4bb5-905f-4ed9d01af8e4)
 
 
-
-Creating a New module in Go
+**Creating a New module in Go**
 ---------------------------
 
 --> Create a new package or new module using mkdir command (here greetings) and redirect the directory using cd command
