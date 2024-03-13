@@ -108,7 +108,9 @@ Hello world program in Go
 --> Create a new package or new module using mkdir command (here greetings) and redirect the directory using cd command
 
 --> Create a new file named as greetings.go
-   `  package greetings
+
+
+    `` package greetings
 
       import "fmt"
 
