@@ -151,7 +151,7 @@ Hello world program in Go
 
 
 --> **In hello.go**
-``
+
 
   ``package main
 
@@ -210,9 +210,7 @@ Hello world program in Go
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/9d2f8502-17b9-4104-88a0-7d947e7da15f)
 
--->
-
-!image(https://github.com/Harshinis4041/7376212IT150/assets/158650670/749c5980abaa-4a6a-80f9-6936f049dfd2)
+--> !image(https://github.com/Harshinis4041/7376212IT150/assets/158650670/749c5980abaa-4a6a-80f9-6936f049dfd2)
 
 
 -->
