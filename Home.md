@@ -131,19 +131,30 @@ Hello world program in Go
 
 **Commands:**
 
-      `go mod init example.com/greetings`
+     `` `go mod init example.com/greetings```
 
-     -- func main is not there so this code wouldn't run // in go Lang it is needed
 
-     -- To resolve this we have to call the code from another module
+
+--> func main is not there so this code wouldn't run // in go Lang it is needed
+
+
+--> To resolve this we have to call the code from another module
+
    
-**To call code from another module**    
+**To call code from another module**   
+ 
                            
-     -- Go lang has Slices data structures // in python like list
-        
-     -- Create a new folder (here hello) -- a new directory
+-->  Go lang has Slices data structures // in python like list
 
-     -- **In hello.go**
+        
+--> Create a new folder (here hello) -- a new directory
+
+
+--> **In hello.go**
+
+
+
+
 `
               package main
               import (
