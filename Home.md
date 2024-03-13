@@ -153,7 +153,7 @@ Hello world program in Go
 --> **In hello.go**
 
 
- `` ``package main``
+ ` package main `
 
      import (
 
@@ -273,7 +273,7 @@ API end points and HTTP server
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6b6d0e08-69c3-4c5f-ae89-ed39478fd08b)      
 
 -->  
-     ````go run .\main.go``
+     `go run .\main.go`
 
        Server running (port=8080), route: http://localhost:8080/helloworld``
 
@@ -287,6 +287,7 @@ API end points and HTTP server
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/d4e2b2bb-1720-4515-90b3-366c639ce4cd)
 
 --> Launching the localhost port in the postman in get method
+
  
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/11688147-1ea7-4e57-8a20-0c0f6ac80565)
 
@@ -329,13 +330,17 @@ API end points and HTTP server
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6a1ac9c7-7250-4b07-b7df-aea25ecf9b82)
 
 --> Docker Desktop which was installed earlier is used now to push the images and containerize the same.
---> This is useaully done by creating two new files - Docker (here Docker and Docker-old.
--->** Commands **
-    `docker login
-    
-     docker tag 7376212it150-multistage student/7376212it150 //here the number must be in small letters and this is the folder name while writing it here need not required to change the folder name itself, simply changing here is enough.
 
-     docker push student/7376212it150
+--> This is usually done by creating two new files - Docker (here Docker and Docker-old.
+
+-->** Commands **
+
+
+    --`docker login
+    
+    -- docker tag 7376212it150-multistage student/7376212it150 //here the number must be in small letters and this is the folder name while writing it here need not required to change the folder name itself, simply changing here is enough.
+
+    --docker push student/7376212it150
 
 `
 
@@ -345,7 +350,6 @@ API end points and HTTP server
 
 
 
-![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/a9b5ea76-0971-40d1-9c81-1faf9aee9abd)
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/db827827-4c72-4120-ab65-a7f4c74cd357)
 
 
