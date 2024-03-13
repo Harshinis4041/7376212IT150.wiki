@@ -329,6 +329,15 @@ API end points and HTTP server
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6a1ac9c7-7250-4b07-b7df-aea25ecf9b82)
 
 --> Docker Desktop which was installed earlier is used now to push the images and containerize the same.
+--> This is useaully done by creating two new files - Docker (here Docker and Docker-old.
+-->** Commands **
+    `docker login
+    
+     docker tag 7376212it150-multistage student/7376212it150 //here the number must be in small letters and this is the folder name while writing it here need not required to change the folder name itself, simply changing here is enough.
+
+     docker push student/7376212it150
+
+`
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/33c854a3-3236-4877-b41d-4cbdc4a04b3f)
 
@@ -348,7 +357,8 @@ API end points and HTTP server
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/54da1810-53ab-44eb-a707-36341378d50a)
 
-Reflcetion in the DockerHUb
+--> Reflection in the DockerHub where we can see the repository being pushed inside:
+
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/ed47b851-1a64-4ac0-9a72-bd82db6d3a00)
 
 
