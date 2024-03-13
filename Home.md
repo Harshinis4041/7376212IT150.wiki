@@ -55,29 +55,39 @@ Hello world program in Go
 
  
 
---> hello.go can be pushed into github instead of .exe because if we need to do some changes then it can be 
-    done 
-   -- .gitignore can be used to stop .exe (or any not required) files to get pushed into the GitHub
+--> hello.go can be pushed into github instead of .exe because if we need to do some changes then it can be done 
 
---> External package import commands
+-- .gitignore can be used to stop .exe (or any not required) files to get pushed into the GitHub
+
+--> **External package import commands**
  
     ` package main
-    import "fmt"
-    import "rsc.io/quote"
-    func main() {
-    fmt.Println(quote.Go())
-    }`
+
+     import "fmt"
+      
+     import "rsc.io/quote"
+   
+     func main() {
+
+     fmt.Println(quote.Go())
+ 
+     }`
    
 
-   -- Error in the terminal : **"could not import rsc.io/quote (cannot find package)"**_
-       Commands to rectify the error
-            ``go mod init hello
-             go mod tidy
-             go run hello.go``
+-- Error in the terminal : **"could not import rsc.io/quote (cannot find package)"**
+
+
+-- Commands to rectify the error
+
+    ``go mod init hello
+
+      go mod tidy
+
+      go run hello.go``
          
+-->
 
-
-     ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6d2c9e3d-4814-48af-9f50-78f142df5248)
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6d2c9e3d-4814-48af-9f50-78f142df5248)
 
    
      ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/0a43f230-5cea-4378-b07a-f75120e2e196)
