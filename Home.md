@@ -9,15 +9,16 @@ Steps for initial installation
 
   ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6bfb74ac-247e-481c-ae3a-87b44e069d49) 
 
---> Install GoLang (Runtime extension) from the url:https://go.dev/dl/
+--> Install GoLang (Runtime extension) from the url: https://go.dev/dl/
 
---> Install Postman application (to test the rest API) from the url:https://www.postman.com/downloads/
--- Sign in with the personal account 
+--> Install Postman application (to test the rest API) from the url: 
+  https://www.postman.com/downloads/
+ -- Sign in with the personal account 
 
  
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/2daa2920-865d-4d52-9164-6c786e956098)
 
---> Install Docker for desktop from the url:https://www.docker.com/products/docker-desktop/
+--> Install Docker for desktop from the url: https://www.docker.com/products/docker-desktop/
    -- Sign in with Docker using the personal account (in docker hub)
 
 
@@ -27,18 +28,20 @@ Hello world program in Go
 
 --> In VS code create a new folder and a file name with an extension .go (here hello.go)
 
---> package main
+-->`` package main
 
-import "fmt"
+      import "fmt"
 
-func main() {
-    fmt.Println("Hello, World!")
-}
+      func main() {
 
---> Run the above program using the following command -- go run hello.go (file name)
+      fmt.Println("Hello, World!")
+
+      }``
+
+--> Run the above program using the following command -- go run hello.go (file name) in the terminal
   
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/27347f8e-bb14-4752-9f00be0efe21fed1)
-![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/bd6794d9-5bba-4e2c-b91f-1e8fde21d18e)
+
 
 
 --> Build the code using the following command  //where a file is created with .exe extension
