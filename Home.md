@@ -151,8 +151,9 @@ Hello world program in Go
 
 
 --> **In hello.go**
+``
 
-   ``package main
+  ``package main
 
      import (
 
@@ -171,44 +172,50 @@ Hello world program in Go
       fmt.Println(message)
 
       }
-````
+`
+
 
 --> ** Reflection of code in go.mod inside hello folder**
 
 
-               ``module example.com/hello
+    ``module example.com/hello
 
-                 go 1.22.1
+      go 1.22.1
  
-                 replace example.com/greetings => ../greetings
+      replace example.com/greetings => ../greetings
 
-                 require example.com/greetings v0.0.0-00010101000000-000000000000``
+      require example.com/greetings v0.0.0-00010101000000-000000000000``
 
 
-**Commands used:**
 
-            ``cd hello
+--> **Commands used:**
 
-              go mod init example.com/
+     ``cd hello
 
-              go mod edit -replace example.com/greetings=../greetings
+      go mod init example.com/
 
-              go mod tidy
+      go mod edit -replace example.com/greetings=../greetings
 
-              go run hello.go 
+      go mod tidy
 
-``
+      go run hello.go 
 
+
+
+-->
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/765c860b-de68-4390-a822-a4945f4f8779)
 
+-->
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/9d2f8502-17b9-4104-88a0-7d947e7da15f)
 
+-->
 
 !image(https://github.com/Harshinis4041/7376212IT150/assets/158650670/749c5980abaa-4a6a-80f9-6936f049dfd2)
 
 
+-->
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/d3f59f73-7943-4bb1-9a4f-967f4248af63)
 
