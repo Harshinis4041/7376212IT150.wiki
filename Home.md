@@ -152,8 +152,8 @@ Hello world program in Go
 
 --> **In hello.go**
 
-``
-  ``package main
+
+ `` ``package main``
 
      import (
 
@@ -273,7 +273,7 @@ API end points and HTTP server
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6b6d0e08-69c3-4c5f-ae89-ed39478fd08b)      
 
 -->  
-     ``go run .\main.go
+     ````go run .\main.go``
 
        Server running (port=8080), route: http://localhost:8080/helloworld``
 
@@ -328,6 +328,7 @@ API end points and HTTP server
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/6a1ac9c7-7250-4b07-b7df-aea25ecf9b82)
 
+--> Docker Desktop which was installed earlier is used now to push the images and containerize the same.
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/33c854a3-3236-4877-b41d-4cbdc4a04b3f)
 
