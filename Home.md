@@ -355,6 +355,7 @@ API end points and HTTP server
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/ca294a58-5096-4aa9-9100-e7ec1ad77b4d)
 
+--> Reflection in the Docker desktop once the images are pushed in:
 
 ![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/65657aa4-541f-4e1e-8295-97018e589b26)
 
