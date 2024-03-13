@@ -152,28 +152,38 @@ Hello world program in Go
 
 --> **In hello.go**
 
+   ``package main
+
+     import (
+
+     "fmt"
+
+     "example.com/greetings"
+
+      )
+
+      func main() {
+
+      // Get a greeting message and print it.
+ 
+      message := greetings.Hello("Gladys")
+ 
+      fmt.Println(message)
+
+      }
+````
+
+--> ** Reflection of code in go.mod inside hello folder**
 
 
+               ``module example.com/hello
 
-`
-              package main
-              import (
-	      "fmt"
-              "example.com/greetings"
-               )
-               func main() {
-	       // Get a greeting message and print it.
-	       message := greetings.Hello("Gladys")
-	       fmt.Println(message)
-               }
-`
+                 go 1.22.1
+ 
+                 replace example.com/greetings => ../greetings
 
-     ** Reflection of code in go.mod inside hello folder**
+                 require example.com/greetings v0.0.0-00010101000000-000000000000``
 
-               module example.com/hello
-               go 1.22.1
-               replace example.com/greetings => ../greetings
-               require example.com/greetings v0.0.0-00010101000000-000000000000
 
 **Commands used:**
 
