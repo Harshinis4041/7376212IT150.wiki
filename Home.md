@@ -28,7 +28,8 @@ Hello world program in Go
 
 --> In VS code create a new folder and a file name with an extension .go (here hello.go)
 
--->`` package main
+-->
+   `` package main
 
       import "fmt"
 
@@ -40,9 +41,7 @@ Hello world program in Go
 
 --> Run the above program using the following command -- go run hello.go (file name) in the terminal
   
-![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/27347f8e-bb14-4752-9f00be0efe21fed1)
-
-
+![image](https://github.com/Harshinis4041/7376212IT150/assets/158650670/bd6794d9-5bba-4e2c-b91f-1e8fde21d18e)
 
 --> Build the code using the following command  //where a file is created with .exe extension
    -- go build hello.go 
